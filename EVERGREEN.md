@@ -1,6 +1,6 @@
 Free tiers by provider, ranked by the Tokenation score, highest first. Scoring rule on the landing page.
 
-Updated 2026-12-02
+Updated 2026-12-03
 
 | Provider | Model ID | Overview | Free quota | Score | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -20,65 +20,66 @@ Updated 2026-12-02
 | **Zhipu AI (BigModel)** | `glm-4.6v-flash` | Free visual reasoning model with 128K context | Several Flash models free in/out; rate … | **67.60** | [→](https://open.bigmodel.cn/) |
 | **Zhipu AI (BigModel)** | `glm-4.7-flash` | Free text model with 200K context | Several Flash models free in/out; rate … | **67.60** | [→](https://open.bigmodel.cn/) |
 | **Zhipu AI (BigModel)** | `glm-4v-flash` | Zhipu free image-understanding model, 16K context. | Several Flash models free in/out; rate … | **67.60** | [→](https://open.bigmodel.cn/) |
-| **AiHubMix** | `xiaomi-mimo-v2.6-pro-free` | Xiaomi MiMo V2.6 Pro flagship | 78 models at $0; 100 req/day, 1M tokens… | **53.47** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `qwen3.8-max-free` | Qwen3.8 Max flagship | 78 models at $0; 100 req/day, 1M tokens… | **52.87** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-5.3-free` | GLM 5.3 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **52.47** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-5.3-flash-free` | GLM 5.3 Flash coding variant | 78 models at $0; 100 req/day, 1M tokens… | **50.47** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gemini-3.8-flash-free` | Gemini 3.8 Flash | 78 models at $0; 100 req/day, 1M tokens… | **49.87** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `xiaomi-mimo-v2.6-flash-free` | Xiaomi MiMo V2.6 Flash | 78 models at $0; 100 req/day, 1M tokens… | **47.87** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `xiaomi-mimo-v2.6-pro-free` | Xiaomi MiMo V2.6 Pro flagship | 80 models at $0; 100 req/day, 1M tokens… | **53.47** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `qwen3.8-max-free` | Qwen3.8 Max flagship | 80 models at $0; 100 req/day, 1M tokens… | **52.87** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-5.3-free` | GLM 5.3 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **52.47** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-5.3-flash-free` | GLM 5.3 Flash coding variant | 80 models at $0; 100 req/day, 1M tokens… | **50.47** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gemini-3.8-flash-free` | Gemini 3.8 Flash | 80 models at $0; 100 req/day, 1M tokens… | **49.87** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `xiaomi-mimo-v2.6-flash-free` | Xiaomi MiMo V2.6 Flash | 80 models at $0; 100 req/day, 1M tokens… | **47.87** | [→](https://aihubmix.com/models/free) |
 | **OpenRouter** | `baidu/ernie-5.5-flash-preview:free` | Baidu ERNIE 5.5 Flash Preview, 280B parameters. | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
 | **OpenRouter** | `google/gemma-4-26b-a4b-it:free` | Google open 26B MoE, 4B active, multimodal | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
-| **OpenRouter** | `inclusionai/ling-3.2-flash:free` | inclusionAI Ling 3.2 hybrid reasoning model with image input | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
+| **OpenRouter** | `google/gemma-4-31b-it:free` | Google Gemma 4 31B dense multimodal, 256K context. | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
 | **OpenRouter** | `liquid/lfm-3-1.7b:free` | Compact 1.7B text model from Liquid AI, 256K context. | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
 | **OpenRouter** | `particle-ai/particle-1:free` | Particle AI agentic coding model with token-efficient reasoning | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
-| **OpenRouter** | `recursive/flint-v1.0:free` | Recursive 40B MoE coder, 2.5B active | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
-| **AiHubMix** | `hy3-free` | Tencent Hunyuan Hy3 | 78 models at $0; 100 req/day, 1M tokens… | **39.47** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gemini-3.5-flash-lite-free` | Gemini 3.5 Flash Lite | 78 models at $0; 100 req/day, 1M tokens… | **37.40** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-4.6-free` | GLM 4.6 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-4.7-free` | GLM 4.7 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-5-free` | GLM 5 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-5-turbo-free` | GLM 5 Turbo coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-5.1-free` | GLM 5.1 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-5.2-free` | GLM 5.2 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-glm-5.4-free` | GLM 5.4 coding variant in AiHubMix free pool | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-kimi-k3-free` | Kimi K3 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-minimax-m2-free` | MiniMax M2 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-minimax-m2.1-free` | MiniMax M2.1 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-minimax-m2.5-free` | MiniMax M2.5 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `coding-minimax-m2.7-free` | MiniMax M2.7 coding variant | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `dots-3-note-preview-free` | Dots3 Note preview | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `flint-v1.0-free` | Recursive 40B MoE coding model | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gemini-3-flash-preview-free` | Gemini 3 Flash preview | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gemini-3.6-flash-free` | Gemini 3.6 Flash | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gemini-3.7-flash-free` | Gemini 3.7 Flash | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gemma-4-26b-a4b-it-free` | Gemma 4 26B MoE instruct | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gemma-4-31b-it-free` | Gemma 4 31B dense instruct | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `glm-4.7-flash-free` | GLM 4.7 Flash | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gpt-4.1-free` | GPT 4.1 | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gpt-4o-free` | GPT 4o multimodal | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `gpt-5.5-free` | GPT 5.5 | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `inkling-2-small-free` | Multimodal MoE reasoning model from Thinking Machines. | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `intern-s2-free` | Shanghai AI Lab Intern S2 | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `k2.6-code-preview-free` | Kimi K2.6 code preview | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `kimi-for-coding-free` | Kimi coding build | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `laguna-s-2.1-free` | Poolside Laguna S 2.1 coding model | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `laguna-xs-2.1-free` | Poolside Laguna XS 2.1 compact | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `lfm-3-1.7b-free` | Compact 1.7B text model from Liquid AI. | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `ling-3.0-flash-free` | Ant Group Ling 3.0 Flash | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `ling-3.2-flash-free` | inclusionAI Ling 3.2 Flash hybrid reasoning, 1M context. | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `mimo-v2-flash-free` | Xiaomi MiMo V2 Flash | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `minimax-m2.7-free` | MiniMax M2.7 general chat | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `nemotron-3-nano-30b-a3b-free` | Nemotron 3 Nano 30B MoE | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `nemotron-3-nano-omni-30b-a3b-reasoning-free` | Nemotron 3 Nano omni reasoning | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `nemotron-3-super-120b-a12b-free` | Nemotron 3 Super 120B MoE | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `nemotron-3-ultra-550b-a55b-free` | Nemotron 3 Ultra 550B MoE | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `particle-1-free` | Particle AI agentic coding model, 1M context. | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `qwen3.6-plus-preview-free` | Qwen3.6 Plus preview | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `qwen3.8-flash-free` | Qwen3.8 Flash | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `union-alpha-free` | codename model in AiHubMix free pool | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `xiaomi-mimo-v2-omni-free` | Xiaomi MiMo V2 omnimodal | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `xiaomi-mimo-v2-pro-free` | Xiaomi MiMo V2 Pro flagship | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `xiaomi-mimo-v2.5-free` | Xiaomi MiMo V2.5 base | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `xiaomi-mimo-v2.5-pro-free` | Xiaomi MiMo V2.5 Pro flagship | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | `xing4.0-29b-a4b-free` | TeleAI Xing4.0 29B MoE | 78 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **OpenRouter** | `recursive/flint-v1.1:free` | Recursive Flint v1.1 MoE coder, 2.5B active | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
+| **AiHubMix** | `hy3-free` | Tencent Hunyuan Hy3 | 80 models at $0; 100 req/day, 1M tokens… | **39.47** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gemini-3.5-flash-lite-free` | Gemini 3.5 Flash Lite | 80 models at $0; 100 req/day, 1M tokens… | **37.40** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-4.6-free` | GLM 4.6 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-4.7-free` | GLM 4.7 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-5-free` | GLM 5 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-5-turbo-free` | GLM 5 Turbo coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-5.1-free` | GLM 5.1 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-5.2-free` | GLM 5.2 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-glm-5.4-free` | GLM 5.4 coding variant in AiHubMix free pool | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-kimi-k3-free` | Kimi K3 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-minimax-m2-free` | MiniMax M2 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-minimax-m2.1-free` | MiniMax M2.1 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-minimax-m2.5-free` | MiniMax M2.5 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `coding-minimax-m2.7-free` | MiniMax M2.7 coding variant | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `dots-3-note-preview-free` | Dots3 Note preview | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `flint-v1.0-free` | Recursive 40B MoE coding model | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `flint-v1.1-free` | Recursive Flint v1.1 MoE coder, 39.8B total | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gemini-3-flash-preview-free` | Gemini 3 Flash preview | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gemini-3.6-flash-free` | Gemini 3.6 Flash | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gemini-3.7-flash-free` | Gemini 3.7 Flash | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gemma-4-26b-a4b-it-free` | Gemma 4 26B MoE instruct | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gemma-4-31b-it-free` | Gemma 4 31B dense instruct | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `glm-4.7-flash-free` | GLM 4.7 Flash | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gpt-4.1-free` | GPT 4.1 | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gpt-4o-free` | GPT 4o multimodal | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `gpt-5.5-free` | GPT 5.5 | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `inkling-2-small-free` | Multimodal MoE reasoning model from Thinking Machines. | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `intern-s2-free` | Shanghai AI Lab Intern S2 | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `k2.6-code-preview-free` | Kimi K2.6 code preview | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `kimi-for-coding-free` | Kimi coding build | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `laguna-s-2.1-free` | Poolside Laguna S 2.1 coding model | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `laguna-xs-2.1-free` | Poolside Laguna XS 2.1 compact | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `lfm-3-1.7b-free` | Compact 1.7B text model from Liquid AI. | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `ling-3.0-flash-free` | Ant Group Ling 3.0 Flash | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `ling-3.2-flash-free` | inclusionAI Ling 3.2 Flash hybrid reasoning, 1M context. | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `mimo-v2-flash-free` | Xiaomi MiMo V2 Flash | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `minimax-m2.7-free` | MiniMax M2.7 general chat | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `nemotron-3-nano-30b-a3b-free` | Nemotron 3 Nano 30B MoE | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `nemotron-3-nano-omni-30b-a3b-reasoning-free` | Nemotron 3 Nano omni reasoning | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `nemotron-3-super-120b-a12b-free` | Nemotron 3 Super 120B MoE | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `nemotron-3-ultra-550b-a55b-free` | Nemotron 3 Ultra 550B MoE | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `particle-1-free` | Particle AI agentic coding model, 1M context. | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `qwen3.6-plus-preview-free` | Qwen3.6 Plus preview | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `qwen3.8-flash-free` | Qwen3.8 Flash | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `union-alpha-free` | codename model in AiHubMix free pool | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `xiaomi-mimo-v2-omni-free` | Xiaomi MiMo V2 omnimodal | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `xiaomi-mimo-v2-pro-free` | Xiaomi MiMo V2 Pro flagship | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `xiaomi-mimo-v2.5-free` | Xiaomi MiMo V2.5 base | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `xiaomi-mimo-v2.5-pro-free` | Xiaomi MiMo V2.5 Pro flagship | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | `xing4.0-29b-a4b-free` | TeleAI Xing4.0 29B MoE | 80 models at $0; 100 req/day, 1M tokens… | **30.20** | [→](https://aihubmix.com/models/free) |
 | **GroqCloud** | `qwen/qwen3.8-27b` | Open-weight dense vision-language model from Qwen. | 30 RPM, 1,000 RPD, 200K TPD | **24.28** | [→](https://console.groq.com/keys) |
