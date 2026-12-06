@@ -1,4 +1,4 @@
-![updated](https://img.shields.io/badge/updated-2026--12--03-blue) ![offers](https://img.shields.io/badge/offers-11-brightgreen) ![verified](https://img.shields.io/badge/verified-against%20official%20pages-success) ![scored](https://img.shields.io/badge/every%20row-scored%200--100-blueviolet)
+![updated](https://img.shields.io/badge/updated-2026--12--06-blue) ![offers](https://img.shields.io/badge/offers-11-brightgreen) ![verified](https://img.shields.io/badge/verified-against%20official%20pages-success) ![scored](https://img.shields.io/badge/every%20row-scored%200--100-blueviolet)
 
 # Tokenation<a id="top"></a>
 
@@ -17,14 +17,14 @@ The 9 best deals on the site right now, ranked by the Tokenation score.
 | Provider | Type | Model ID | Overview | Free quota | AA | Free until | Score | Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Google Gemini API** | Evergreen | `gemini-4-hydrogen` | Google's Gemini 4 flagship with a 1M-token context | Gemini 4 Hydrogen and 3.8 Flash… | 54.1 | Ongoing | **96.07** | [→](https://aistudio.google.com/apikey) |
-| **AMD Radeon Cloud** | Evergreen | `deepseek-v4.1-flash` | October 2026 snapshot of DeepSeek V4.1 Flash | 16 hosted models; daily point cap… | 32.4 | Ongoing | **81.60** | [→](https://developer.amd.com.cn/radeon/tokenfactory) |
-| **OpenCode Zen** | Limited-time | `deepseek-v4.1-flash-free` | DeepSeek V4.1 Flash free for a limited time | 11 limited-time free models; OpenCode… | 32.4 | No deadline announced | **81.60** | [→](https://opencode.ai/docs/zen/) |
-| **OpenCode Go** | Limited-time | `beam-contributor` | Beam open-weight model, 501B total, trains on prompts | 2 free models; outside the Go allowance | 30.3 | No deadline announced | **80.20** | [→](https://opencode.ai/docs/go/) |
-| **Vercel AI Gateway** | Limited-time | `reflection/beam-contributor` | Beam open-weight model, 501B total, trains on prompts | 4 free models rendered (22 promo slots … | 30.3 | No deadline announced | **80.20** | [→](https://vercel.com/ai-gateway) |
+| **AMD Radeon Cloud** | Evergreen | `deepseek-v4.1-flash` | October 2026 snapshot of DeepSeek V4.1 Flash | 18 hosted models; daily point cap… | 32.4 | Ongoing | **81.60** | [→](https://developer.amd.com.cn/radeon/tokenfactory) |
+| **OpenCode Zen** | Limited-time | `deepseek-v4.1-flash-free` | DeepSeek V4.1 Flash free for a limited time | 13 limited-time free models; OpenCode… | 32.4 | No deadline announced | **81.60** | [→](https://opencode.ai/docs/zen/) |
+| **OpenCode Go** | Limited-time | `beam-contributor` | Beam open-weight model, 501B total, trains on prompts | 3 free models; outside the Go allowance | 30.3 | No deadline announced | **80.20** | [→](https://opencode.ai/docs/go/) |
+| **Vercel AI Gateway** | Limited-time | `reflection/beam-contributor` | Beam open-weight model, 501B total, trains on prompts | 5 free models rendered (24 promo slots … | 30.3 | No deadline announced | **80.20** | [→](https://vercel.com/ai-gateway) |
 | **Google Gemini API** | Evergreen | `gemini-3.8-flash` | Google's strongest Flash model for coding, agents and multi-step reasoning. | Gemini 4 Hydrogen and 3.8 Flash… | 30.8 | Ongoing | **68.55** | [→](https://aistudio.google.com/apikey) |
-| **AiHubMix** | Evergreen | `xiaomi-mimo-v2.6-pro-free` | Xiaomi MiMo V2.6 Pro flagship | 80 models at $0; 100 req/day, 1M tokens… | 46.3 | Ongoing | **53.47** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | Evergreen | `qwen3.8-max-free` | Qwen3.8 Max flagship | 80 models at $0; 100 req/day, 1M tokens… | 45.4 | Ongoing | **52.87** | [→](https://aihubmix.com/models/free) |
-| **AiHubMix** | Evergreen | `coding-glm-5.3-free` | GLM 5.3 coding variant | 80 models at $0; 100 req/day, 1M tokens… | 44.8 | Ongoing | **52.47** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | Evergreen | `xiaomi-mimo-v2.6-pro-free` | Xiaomi MiMo V2.6 Pro flagship | 81 models at $0; 100 req/day, 1M tokens… | 46.3 | Ongoing | **53.47** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | Evergreen | `qwen3.8-max-free` | Qwen3.8 Max flagship | 81 models at $0; 100 req/day, 1M tokens… | 45.4 | Ongoing | **52.87** | [→](https://aihubmix.com/models/free) |
+| **AiHubMix** | Evergreen | `coding-glm-5.3-free` | GLM 5.3 coding variant | 81 models at $0; 100 req/day, 1M tokens… | 44.8 | Ongoing | **52.47** | [→](https://aihubmix.com/models/free) |
 
 Top 9 of 91 scored model rows. Scoring rule below. Full lists below.
 
