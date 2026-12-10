@@ -1,6 +1,6 @@
 Free tiers by provider, ranked by the Tokenation score, highest first. Scoring rule on the landing page.
 
-Updated 2026-12-09
+Updated 2026-12-10
 
 | Provider | Model ID | Overview | Free quota | Score | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -27,9 +27,9 @@ Updated 2026-12-09
 | **AiHubMix** | `gemini-3.8-flash-free` | Gemini 3.8 Flash | 82 models at $0; 100 req/day, 1M tokens… | **49.87** | [→](https://aihubmix.com/models/free) |
 | **AiHubMix** | `xiaomi-mimo-v2.6-flash-free` | Xiaomi MiMo V2.6 Flash | 82 models at $0; 100 req/day, 1M tokens… | **47.87** | [→](https://aihubmix.com/models/free) |
 | **OpenRouter** | `google/gemma-4-26b-a4b-it:free` | Google open 26B MoE, 4B active, multimodal | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
+| **OpenRouter** | `google/gemma-4-31b-it:free` | Google Gemma 4 31B dense multimodal, 256K context. | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
 | **OpenRouter** | `liquid/lfm-3-1.7b:free` | Compact 1.7B text model from Liquid AI, 256K context. | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
 | **OpenRouter** | `meta/muse-ember-1.1:free` | Meta lightweight execution model for high-volume coding and agent subtasks | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
-| **OpenRouter** | `particle-ai/particle-1:free` | Particle AI agentic coding model with token-efficient reasoning | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
 | **OpenRouter** | `recursive/flint-v1.1:free` | Recursive Flint v1.1 MoE coder, 2.5B active | :free models $0, 20 RPM, 50 RPD | **41.75** | [→](https://openrouter.ai/collections/free-models) |
 | **AiHubMix** | `hy3-free` | Tencent Hunyuan Hy3 | 82 models at $0; 100 req/day, 1M tokens… | **39.47** | [→](https://aihubmix.com/models/free) |
 | **AiHubMix** | `gemini-3.5-flash-lite-free` | Gemini 3.5 Flash Lite | 82 models at $0; 100 req/day, 1M tokens… | **37.40** | [→](https://aihubmix.com/models/free) |
