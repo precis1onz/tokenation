@@ -1,10 +1,10 @@
 Limited-time offers by provider, ranked by the Tokenation score, highest first. Scoring rule on the landing page.
 
-Updated 2026-12-10
+Updated 2026-12-11
 
 | Provider | Model ID | Overview | Free quota | Free until | Score | Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Qoder** | `minimax-m4` | MiniMax's flagship multimodal model for complex coding and professional work | MiniMax M4 free within an unpublished… | 2026-12-12 (in 2 days) | **91.13** | [→](https://docs.qoder.com/events/minimax-m4-discount.md) |
+| **Qoder** | `minimax-m4` | MiniMax's flagship multimodal model for complex coding and professional work | MiniMax M4 free within an unpublished… | 2026-12-12 (in 1 days) | **91.13** | [→](https://docs.qoder.com/events/minimax-m4-discount.md) |
 | **OpenCode Zen** | `deepseek-v4.1-flash-free` | DeepSeek V4.1 Flash free for a limited time | 13 limited-time free models; OpenCode… | No deadline announced | **81.60** | [→](https://opencode.ai/docs/zen/) |
 | **OpenCode Go** | `beam-contributor` | Beam open-weight model, 501B total, trains on prompts | 3 free models; outside the Go allowance | No deadline announced | **80.20** | [→](https://opencode.ai/docs/go/) |
 | **Vercel AI Gateway** | `reflection/beam-contributor` | Beam open-weight model, 501B total, trains on prompts | 5 free models rendered (25 promo slots … | No deadline announced | **80.20** | [→](https://vercel.com/ai-gateway) |

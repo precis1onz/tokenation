@@ -1,4 +1,4 @@
-![updated](https://img.shields.io/badge/updated-2026--12--10-blue) ![offers](https://img.shields.io/badge/offers-11-brightgreen) ![verified](https://img.shields.io/badge/verified-against%20official%20pages-success) ![scored](https://img.shields.io/badge/every%20row-scored%200--100-blueviolet)
+![updated](https://img.shields.io/badge/updated-2026--12--11-blue) ![offers](https://img.shields.io/badge/offers-11-brightgreen) ![verified](https://img.shields.io/badge/verified-against%20official%20pages-success) ![scored](https://img.shields.io/badge/every%20row-scored%200--100-blueviolet)
 
 # Tokenation<a id="top"></a>
 
@@ -17,7 +17,7 @@ The 10 best deals on the site right now, ranked by the Tokenation score.
 | Provider | Type | Model ID | Overview | Free quota | AA | Free until | Score | Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Google Gemini API** | Evergreen | `gemini-4-hydrogen` | Google's Gemini 4 flagship with a 1M-token context | Gemini 4 Hydrogen and 3.8 Flash… | 54.1 | Ongoing | **96.07** | [→](https://aistudio.google.com/apikey) |
-| **Qoder** | Limited-time | `minimax-m4` | MiniMax's flagship multimodal model for complex coding and professional work | MiniMax M4 free within an unpublished… | 46.7 | 2026-12-12 (in 2 days) | **91.13** | [→](https://docs.qoder.com/events/minimax-m4-discount.md) |
+| **Qoder** | Limited-time | `minimax-m4` | MiniMax's flagship multimodal model for complex coding and professional work | MiniMax M4 free within an unpublished… | 46.7 | 2026-12-12 (in 1 days) | **91.13** | [→](https://docs.qoder.com/events/minimax-m4-discount.md) |
 | **AMD Radeon Cloud** | Evergreen | `deepseek-v4.1-flash` | October 2026 snapshot of DeepSeek V4.1 Flash | 18 hosted models; daily point cap… | 32.4 | Ongoing | **81.60** | [→](https://developer.amd.com.cn/radeon/tokenfactory) |
 | **OpenCode Zen** | Limited-time | `deepseek-v4.1-flash-free` | DeepSeek V4.1 Flash free for a limited time | 13 limited-time free models; OpenCode… | 32.4 | No deadline announced | **81.60** | [→](https://opencode.ai/docs/zen/) |
 | **OpenCode Go** | Limited-time | `beam-contributor` | Beam open-weight model, 501B total, trains on prompts | 3 free models; outside the Go allowance | 30.3 | No deadline announced | **80.20** | [→](https://opencode.ai/docs/go/) |
